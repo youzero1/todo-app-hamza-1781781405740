@@ -15,5 +15,6 @@ export default defineConfig({
     minify: 'esbuild',
     sourcemap: false,
     chunkSizeWarningLimit: 2000,
+    cssMinify: 'esbuild',
   },
 });
